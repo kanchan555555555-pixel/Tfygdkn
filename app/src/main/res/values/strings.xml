@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Ultra4K</string>
+    <string name="cd_app_logo">Ultra4K Studio Logo</string>
+    <string name="cd_hero_artwork">4K video mastering studio artwork</string>
+    <string name="cd_video_thumbnail">Selected video thumbnail</string>
+    <string name="cd_play_video">Play video</string>
+    <string name="cd_share_video">Share 4K video</string>
+    <string name="cd_delete_video">Delete from library</string>
+</resources>

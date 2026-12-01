@@ -1,0 +1,6 @@
+{
+  "name": "Ultra4K",
+  "description": "Convert and upscale normal videos to crisp 4K UHD with GPU sharpening, color mastering, and gallery export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
